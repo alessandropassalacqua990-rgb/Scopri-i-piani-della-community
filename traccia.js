@@ -38,10 +38,11 @@
     clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' });
   }
 
-  // ---------- Meta Pixel ----------
-  if (ID.PIXEL) {
+  // ---------- Meta Pixel: si carica solo dopo "Accetta" ----------
+  var pixelPronto = false;
+  function caricaPixel() {
+    if (!ID.PIXEL || pixelPronto) return; pixelPronto = true;
     !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('consent', 'revoke');
     fbq('init', ID.PIXEL);
     fbq('track', 'PageView');
   }
@@ -49,7 +50,7 @@
   function concedi() {
     gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted' });
     if (window.clarity) clarity('consentv2', { ad_Storage: 'granted', analytics_Storage: 'granted' });
-    if (window.fbq) fbq('consent', 'grant');
+    caricaPixel();
   }
 
   // ---------- banner cookie ----------
