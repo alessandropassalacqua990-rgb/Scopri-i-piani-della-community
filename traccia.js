@@ -6,7 +6,7 @@
 (function () {
   var ID = {
     GA4: 'G-3R393VVMMD',
-    CLARITY: '',    // es. abcd1234ef
+    CLARITY: 'zkcql33fuo',
     PIXEL: ''       // es. 123456789012345
   };
   var PREZZI = { 'Scheda palestra': 39, 'Solo corsa': 39, 'Palestra + Corsa': 69, 'Percorso completo': 119 };
