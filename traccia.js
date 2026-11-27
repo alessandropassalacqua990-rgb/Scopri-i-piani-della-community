@@ -5,7 +5,7 @@
    Gli ID si scrivono qui sotto. Se un ID è vuoto, quello strumento non parte. */
 (function () {
   var ID = {
-    GA4: '',        // es. G-XXXXXXXXXX
+    GA4: 'G-3R393VVMMD',
     CLARITY: '',    // es. abcd1234ef
     PIXEL: ''       // es. 123456789012345
   };
