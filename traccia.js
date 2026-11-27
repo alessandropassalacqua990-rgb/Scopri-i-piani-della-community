@@ -7,7 +7,7 @@
   var ID = {
     GA4: 'G-3R393VVMMD',
     CLARITY: 'zkcql33fuo',
-    PIXEL: ''       // es. 123456789012345
+    PIXEL: '1870162637764348'
   };
   var PREZZI = { 'Scheda palestra': 39, 'Solo corsa': 39, 'Palestra + Corsa': 69, 'Percorso completo': 119 };
   var CHIAVE = 'superale_consenso';
