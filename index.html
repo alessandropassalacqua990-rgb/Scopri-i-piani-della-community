@@ -462,6 +462,7 @@ f.addEventListener('submit',async e=>{
   if(!document.getElementById('f-ok').checked) return err.textContent='Per continuare serve la spunta su termini e privacy.';
   err.textContent=''; const go=document.getElementById('f-go'); go.disabled=true; go.textContent='Un attimo…';
   try{ await fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome+' '+cognome,email,telefono:tel,consenso:true,fonte:'Landing Black Friday',risposte:[{d:'Piano scelto:',r:PIANI[scelto][0]+' · '+PIANI[scelto][1]+'/mese'},{d:'Stato:',r:'ha compilato il modulo e sta andando al pagamento Stripe'}]}),keepalive:true}); }catch(_){}
+  try{ localStorage.setItem('superale_cliente',JSON.stringify({nome:nome+' '+cognome,email,tel,piano:PIANI[scelto][0]})); }catch(_){}
   const u=new URL(STRIPE[scelto]); u.searchParams.set('prefilled_email',email); u.searchParams.set('client_reference_id',scelto+'_'+tel.replace('+',''));
   location.href=u.toString();
 });
