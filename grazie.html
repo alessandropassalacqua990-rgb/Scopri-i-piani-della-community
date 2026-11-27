@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SUPER-ALE · Benvenuto · Prenota la call di partenza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#f9c108;--navy:#00225a;--navy-deep:#001640;--red:#9e1b2b;--paper:#fafaf7;--ink-soft:#55556a;--muted:#8a8a96;--line:#e6e4dd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:#1a1a2e;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:70px 24px 90px}
+.k{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--red)}
+h1{font-family:'Fraunces',serif;font-weight:400;letter-spacing:-.03em;line-height:1.02;color:var(--navy);font-size:clamp(44px,7vw,76px);margin:18px 0 22px}
+h1 em{font-style:italic;color:var(--red)}
+p.lead{font-size:19px;color:var(--ink-soft)}
+.step{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.step:first-of-type{border-top:1px solid var(--line);margin-top:44px}
+.step i{font-style:normal;font-family:'Fraunces',serif;color:var(--muted)}
+.step b{display:block;font-family:'Fraunces',serif;font-weight:400;font-size:23px;color:var(--navy);margin-bottom:4px}
+.step p{color:var(--ink-soft)}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--yellow);color:var(--navy);text-decoration:none;font-weight:700;font-size:16px;padding:18px 30px;border-radius:999px;margin-top:14px}
+.cal{margin-top:40px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.cal iframe{width:100%;height:720px;border:0;display:block}
+.note{font-size:14px;color:var(--muted);margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="k">Benvenuto in SUPER-ALE</span>
+  <h1>Benvenuto <em>in SUPER-ALE.</em></h1>
+  <p class="lead">Il tuo abbonamento è attivo. Adesso manca solo un passo: prenotare la call di partenza.</p>
+
+  <div class="step"><i>01</i><div><b>Prenota la call di partenza</b><p>Scegli qui sotto giorno e ora. In call facciamo l'anamnesi completa: il tuo livello, i tuoi giorni, il tuo obiettivo.</p><a class="btn" href="https://calendly.com/super-ale-info/30min" target="_blank" rel="noopener">Scegli giorno e ora →</a></div></div>
+  <div class="step"><i>02</i><div><b>Costruiamo il tuo piano</b><p>Sulla base della call preparo il tuo piano e ti arriva il codice per aprirlo nell'app SUPER-ALE.</p></div></div>
+  <div class="step"><i>03</i><div><b>Si parte</b><p>Apri l'app e trovi tutto: la seduta di oggi, i video, il piano corsa sull'orologio se è nel tuo piano.</p></div></div>
+
+  <div class="cal"><iframe src="https://calendly.com/super-ale-info/30min?hide_gdpr_banner=1" title="Prenota la call di partenza" loading="lazy"></iframe></div>
+  <p class="note">Ti arriverà anche una mail di conferma da Stripe con i dettagli dell'abbonamento.</p>
+</div>
+</body>
+</html>

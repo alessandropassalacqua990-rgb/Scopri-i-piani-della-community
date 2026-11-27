@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il test SUPER-ALE · Perché non vedi risultati? Scoprilo in 60 secondi</title>
+<meta name="description" content="7 domande veloci: scopri cosa ti sta bloccando, ricevi 3 consigli pensati per te e il piano giusto da cui partire.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#f9c108;--navy:#00225a;--navy-deep:#001640;--red:#9e1b2b;--green:#1f8a4c;--paper:#fafaf7;--warm:#f4f2ec;--soft:#55556a;--muted:#8a8a96;--line:#e6e4dd}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--navy);color:#fff;min-height:100vh;-webkit-font-smoothing:antialiased;line-height:1.55}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;max-width:680px;margin:0 auto}
+.top b{font-family:'Fraunces',serif;font-weight:500;font-size:20px;letter-spacing:-.01em}
+.top a{color:rgba(255,255,255,.7);font-size:14px;text-decoration:none}
+.prog{max-width:640px;margin:0 auto;height:6px;background:rgba(255,255,255,.12);border-radius:9px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow);transition:width .3s}
+main{max-width:640px;margin:0 auto;padding:34px 22px 80px}
+.scr{display:none;animation:in .3s}
+.scr.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--yellow)}
+h1,h2{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-.02em;line-height:1.08}
+h1{font-size:clamp(36px,7vw,54px);margin:12px 0 16px}
+h1 em,h2 em{font-style:italic;color:var(--yellow)}
+h2{font-size:clamp(28px,5.5vw,38px);margin:10px 0 22px}
+p{color:rgba(255,255,255,.8)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--yellow);color:var(--navy);font-weight:800;font-size:16px;padding:17px 28px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;width:100%;margin-top:22px}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;font-size:16.5px;color:#fff;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 18px;cursor:pointer;transition:background .15s,border-color .15s}
+.opt:hover{background:rgba(255,255,255,.12)}
+.opt.sel{border-color:var(--yellow);background:rgba(249,193,8,.14)}
+.opt .e{font-size:22px}
+.back{background:none;border:none;color:rgba(255,255,255,.6);font:inherit;font-size:14px;margin-top:18px;cursor:pointer}
+.perks{display:grid;gap:10px;margin:22px 0 4px}
+.perks div{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:14px;padding:13px 15px;font-size:15px}
+.form label{display:block;font-size:13px;font-weight:700;color:rgba(255,255,255,.75);margin:12px 0 5px}
+.form input[type=text],.form input[type=email],.form input[type=tel]{width:100%;font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#fff}
+.form input::placeholder{color:rgba(255,255,255,.4)}
+.form .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .ck{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:rgba(255,255,255,.7);margin-top:14px}
+.form .ck input{margin-top:3px;width:18px;height:18px;flex:none}
+.form .ck a{color:#fff}
+.err{color:#ff9aa8;font-weight:700;font-size:14px;margin-top:10px}
+/* risultato */
+.res{background:var(--paper);color:#1a1a2e;border-radius:24px;padding:28px 24px;margin-top:6px}
+.res .k{color:var(--red)}
+.res h2{color:var(--navy)}.res h2 em{color:var(--red)}
+.res p{color:var(--soft)}
+.blk{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px}
+.blk b{display:block;color:var(--navy);font-family:'Fraunces',serif;font-weight:500;font-size:20px;margin-bottom:4px}
+.plan{background:var(--navy);color:#fff;border-radius:18px;padding:22px;margin-top:18px}
+.plan .n{font-size:12px;letter-spacing:.16em;color:var(--yellow);font-weight:800}
+.plan h3{font-family:'Fraunces',serif;font-weight:500;font-size:30px;margin:4px 0 6px}
+.plan p{color:rgba(255,255,255,.8);font-size:15px}
+.plan .pr{display:flex;align-items:baseline;gap:10px;margin-top:10px}
+.plan .pr s{color:rgba(255,255,255,.5);font-weight:700;font-size:20px}
+.plan .pr strong{font-family:'Fraunces',serif;font-weight:500;font-size:44px;color:var(--yellow)}
+.scade{color:#ff9aa8;font-weight:700;font-size:14px;margin-top:8px}
+.wa{display:flex;align-items:center;justify-content:center;gap:10px;background:#25d366;color:#fff;font-weight:800;text-decoration:none;border-radius:999px;padding:15px;margin-top:10px}
+.small{font-size:13px;color:var(--muted);text-align:center;margin-top:12px}
+@media (max-width:520px){.form .g2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><b>SUPER-ALE</b><a href="index.html">Vedi i piani →</a></div>
+<div class="prog"><i id="bar"></i></div>
+<main>
+
+  <section class="scr on" id="s-intro">
+    <span class="k">Il test gratuito · 60 secondi</span>
+    <h1>Perché finora <em>non hai visto risultati?</em></h1>
+    <p>Rispondi a 7 domande veloci. Alla fine scopri cosa ti sta bloccando, ricevi 3 consigli pensati per te e il piano giusto da cui partire.</p>
+    <div class="perks">
+      <div>🎯 <span>Capisci cosa ti ha fermato finora</span></div>
+      <div>💡 <span>3 consigli personalizzati da mettere in pratica subito</span></div>
+      <div>🧭 <span>Il piano giusto per il tuo punto di partenza</span></div>
+    </div>
+    <button class="btn" type="button" id="go">Inizia il test →</button>
+  </section>
+
+  <div id="domande"></div>
+
+  <section class="scr" id="s-form">
+    <span class="k">Ultimo passo</span>
+    <h2>Il tuo risultato è pronto. <em>Dove te lo mandiamo?</em></h2>
+    <p>Lascia i tuoi dati per vedere il risultato completo. Se vuoi, Alessandro o il team ti scrivono per aiutarti a partire.</p>
+    <form class="form" id="lead" novalidate>
+      <div class="g2"><div><label for="l-nome">Nome</label><input type="text" id="l-nome" autocomplete="given-name"></div><div><label for="l-cognome">Cognome</label><input type="text" id="l-cognome" autocomplete="family-name"></div></div>
+      <label for="l-email">Email</label><input type="email" id="l-email" autocomplete="email">
+      <label for="l-tel">Cellulare</label><input type="tel" id="l-tel" autocomplete="tel" placeholder="+39 333 1234567">
+      <label for="l-tel2">Riscrivi il cellulare</label><input type="tel" id="l-tel2" autocomplete="off" placeholder="per sicurezza, una seconda volta">
+      <label class="ck"><input type="checkbox" id="l-ok"><span>Ho letto la <a href="https://app.super-ale.com/#/informativa" target="_blank" rel="noopener">privacy</a> e accetto di essere ricontattato da SUPER-ALE.</span></label>
+      <div class="err" id="l-err"></div>
+      <button class="btn" type="submit" id="l-go">Vedi il mio risultato →</button>
+    </form>
+    <button class="back" type="button" data-back>← indietro</button>
+  </section>
+
+  <section class="scr" id="s-res">
+    <div class="res" id="res"></div>
+  </section>
+</main>
+
+<script>
+const Q = [
+  {id:'obiettivo', t:'Qual è il tuo obiettivo principale?', o:[['grasso','🔥','Perdere grasso'],['tono','💪','Tonificare e mettere muscolo'],['correre','🏃','Correre meglio'],['forma','✨','Tornare in forma e piacermi di nuovo']]},
+  {id:'partenza', t:'Da dove parti?', o:[['zero','🌱','Non mi sono mai allenato'],['periodi','🔁','Mi alleno a periodi, poi mollo'],['anni','🏋️','Mi alleno con costanza da più di un anno']]},
+  {id:'corsa', t:'E la corsa?', o:[['si','👟','Corro già'],['vorrei','🌅','Vorrei iniziare'],['no','🙅','Non mi interessa']]},
+  {id:'giorni', t:'Quanti giorni a settimana puoi allenarti, davvero?', o:[['2','2️⃣','2 giorni'],['3','3️⃣','3 giorni'],['4','4️⃣','4 o più']]},
+  {id:'blocco', t:'Cosa ti ha fermato finora?', o:[['sapere','🤯','Non sapevo cosa fare'],['mollo','📉','Inizio bene, poi dopo qualche settimana mollo'],['tempo','⏱️','Poco tempo'],['cibo','🍝','L\'alimentazione'],['dolori','🩹','Dolori o paura di farmi male']]},
+  {id:'cibo', t:'Sai cosa mangiare per il tuo obiettivo?', o:[['si','✅','Sì, più o meno lo so'],['poco','🤷','Non proprio'],['no','❌','No, vado a caso']]},
+  {id:'seguito', t:'Quanto vuoi essere seguito?', o:[['piano','📋','Mi basta un piano chiaro da seguire'],['seguito','🤝','Voglio qualcuno che mi controlli e mi motivi']]},
+];
+const R = {};
+const DENTRO = new URLSearchParams(location.search).has('dentro');
+if (DENTRO) document.querySelector('.top').style.display='none';
+const dom = document.getElementById('domande');
+Q.forEach((q,i)=>{
+  const s=document.createElement('section'); s.className='scr'; s.id='s-q'+i;
+  s.innerHTML=`<span class="k">Domanda ${i+1} di ${Q.length}</span><h2>${q.t}</h2><div class="opts">${q.o.map(o=>`<button class="opt" type="button" data-v="${o[0]}"><span class="e">${o[1]}</span>${o[2]}</button>`).join('')}</div><button class="back" type="button" data-back>← indietro</button>`;
+  s.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+    s.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel')); b.classList.add('sel');
+    R[q.id]=b.dataset.v; R[q.id+'_testo']=b.textContent.trim();
+    setTimeout(()=>vai(i+2),220);
+  }));
+  dom.appendChild(s);
+});
+const schermi=['s-intro',...Q.map((_,i)=>'s-q'+i),'s-form','s-res'];
+let cur=0;
+function vai(n){
+  cur=n; schermi.forEach((id,i)=>document.getElementById(id).classList.toggle('on',i===n));
+  document.getElementById('bar').style.width=Math.min(100,Math.round(n/(schermi.length-1)*100))+'%';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.getElementById('go').addEventListener('click',()=>vai(1));
+document.querySelectorAll('[data-back]').forEach(b=>b.addEventListener('click',()=>vai(Math.max(0,cur-1))));
+
+// ---------- il piano consigliato ----------
+function piano(){
+  if (R.seguito==='seguito' || R.cibo==='no' || R.blocco==='cibo') return 'completo';
+  const corre = R.corsa!=='no' || R.obiettivo==='correre';
+  if (!corre) return 'scheda';
+  if (R.obiettivo==='correre') return 'corsa';
+  return 'palestra-corsa';
+}
+const PIANI = {
+  'scheda':{n:'Piano 01',t:'Scheda palestra',p:'39 €',w:'50 €',d:'Una scheda cucita su di te, con progressioni settimanali e mensili, e l\'app SUPER-ALE per sapere ogni giorno cosa fare.'},
+  'corsa':{n:'Piano 02',t:'Solo corsa',p:'39 €',w:'50 €',d:'Un piano corsa costruito sul tuo livello, caricato sul tuo Garmin o Apple Watch, con l\'analisi dei tuoi dati ogni domenica.'},
+  'palestra-corsa':{n:'Piano 03',t:'Palestra + Corsa',p:'69 €',w:'80 €',d:'Scheda palestra e piano corsa pensati insieme, nella stessa settimana, così una cosa non rovina l\'altra.'},
+  'completo':{n:'Piano 04',t:'Percorso completo',p:'119 €',w:'140 €',d:'Allenamento, nutrizionista del team, check mensili con Alessandro e assistenza ogni giorno: qualcuno che ti segue passo per passo.'},
+};
+// ---------- cosa ti blocca + 3 consigli ----------
+function analisi(){
+  const blocco = {
+    sapere:['Ti manca una direzione chiara','Senza un piano, ogni allenamento diventa un tentativo e i risultati restano a metà. Ti serve sapere cosa fare, giorno per giorno.'],
+    mollo:['Parti forte, poi la motivazione cala','Succede quando la scheda resta uguale: smetti di vedere progressi e la voglia se ne va. Ti serve un percorso che cresca con te e qualcuno che ti tenga dentro.'],
+    tempo:['Il tempo sembra non bastare mai','Con un piano costruito sui giorni che hai davvero, anche poche sedute a settimana portano risultati.'],
+    cibo:['L\'alimentazione frena tutto il resto','Puoi allenarti benissimo, ma se non sai cosa mangiare i risultati arrivano lenti. Ti serve un piano alimentare sulla tua vita.'],
+    dolori:['La paura di farti male ti tiene fermo','Si parte da esercizi e carichi adatti a te, aumentando per gradi. Così ti alleni con fiducia.'],
+  }[R.blocco];
+  const c = [];
+  const g = R.giorni==='4' ? '4 o più' : R.giorni;
+  ({
+    sapere:()=>c.push(['Scrivi il piano prima di entrare','Entra in palestra sapendo già esercizi, serie e ripetizioni. Decidere sul momento è il modo più veloce per fare sempre le stesse cose.']),
+    mollo:()=>c.push(['Fai crescere qualcosa ogni settimana','Un chilo in più, una ripetizione in più, un minuto in più di corsa. Vedere un progresso piccolo ogni settimana è ciò che ti fa tornare.']),
+    tempo:()=>c.push([`Con ${g} giorni a settimana bastano sedute mirate`,'Meglio poche sedute fatte bene, con un obiettivo preciso, che tante fatte a metà. Mettile in calendario come un appuntamento.']),
+    cibo:()=>c.push(['Parti dalle proteine a ogni pasto','Una fonte di proteine in ogni pasto ti aiuta a restare sazio e a costruire muscolo. È il primo passo più semplice.']),
+    dolori:()=>c.push(['Aumenta i carichi per gradi','Scegli esercizi che non ti danno fastidio e aumenta poco alla volta. In call partiamo proprio dai tuoi dolori.']),
+  })[R.blocco]();
+  ({
+    zero:()=>c.push(['Le prime settimane sono le più belle','Quando parti da zero il corpo risponde in fretta, se impari bene i movimenti. Concentrati sulla tecnica prima che sul peso.']),
+    periodi:()=>c.push(['Ogni volta che riparti non parti da zero','Il corpo ricorda quello che hai fatto. Ti serve una struttura che ti tenga dentro anche nelle settimane storte.']),
+    anni:()=>c.push(['Dopo un anno, conta la progressione','Allenarsi di più serve a poco se il lavoro non cresce con logica. Volume e intensità vanno programmati settimana per settimana.']),
+  })[R.partenza]();
+  if (R.corsa==='vorrei') c.push(['Inizia alternando corsa e camminata','È così che è partito Simone: da un chilometro in più di 9 minuti alla sua prima mezza maratona.']);
+  else if (R.corsa==='si') c.push(['Corri piano più spesso','La maggior parte delle corse dovrebbe essere facile, a un ritmo in cui riesci a parlare. È così che costruisci il motore.']);
+  else if (R.cibo!=='si') c.push(['Non saltare i pasti per dimagrire','Saltare i pasti porta fame e abbuffate. Meglio pasti regolari, con proteine e verdure, sui tuoi orari.']);
+  else c.push(['Dormi almeno 7 ore','Il corpo cambia quando recupera. Il sonno è la parte dell\'allenamento che si fa a letto.']);
+  return {blocco, consigli:c.slice(0,3)};
+}
+
+// ---------- contatto e risultato ----------
+const CRM='https://superale-crm.small-resonance-a93e.workers.dev';
+const soloNumeri=s=>s.replace(/[^0-9+]/g,'');
+document.getElementById('lead').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim(), err=document.getElementById('l-err');
+  const nome=v('l-nome'), cognome=v('l-cognome'), email=v('l-email'), tel=soloNumeri(v('l-tel')), tel2=soloNumeri(v('l-tel2'));
+  if(!nome||!cognome) return err.textContent='Scrivi nome e cognome.';
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return err.textContent='Controlla l\'email: sembra scritta male.';
+  if(tel.replace('+','').length<8) return err.textContent='Controlla il numero di cellulare.';
+  if(tel!==tel2) return err.textContent='I due numeri di cellulare non sono uguali: ricontrollali.';
+  if(!document.getElementById('l-ok').checked) return err.textContent='Per continuare serve la spunta sulla privacy.';
+  err.textContent=''; const go=document.getElementById('l-go'); go.disabled=true; go.textContent='Un attimo…';
+  const p=piano(), a=analisi();
+  const risposte=Q.map(q=>({d:q.t,r:R[q.id+'_testo']||''})).concat([{d:'Piano consigliato:',r:PIANI[p].t},{d:'Cosa lo blocca:',r:a.blocco[0]}]);
+  try{ await fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome+' '+cognome,email,telefono:tel,consenso:true,fonte:'Quiz piani',obiettivo:R.obiettivo_testo,livello:R.partenza_testo,giorni:+R.giorni||null,risposte,ml:{piano_consigliato:PIANI[p].t,blocco:a.blocco[0]+'. '+a.blocco[1],consiglio_1:a.consigli[0]?a.consigli[0].join(': '):'',consiglio_2:a.consigli[1]?a.consigli[1].join(': '):'',consiglio_3:a.consigli[2]?a.consigli[2].join(': '):''}}),keepalive:true}); }catch(_){}
+  try{ sessionStorage.setItem('superale_quiz',JSON.stringify({nome,cognome,email,tel})); }catch(_){}
+  mostra(nome,p,a);
+});
+function mostra(nome,p,a){
+  const P=PIANI[p];
+  const wa='https://wa.me/971552854690?text='+encodeURIComponent(`Ciao Alessandro, sono ${nome}. Ho fatto il test e mi è uscito il piano ${P.t}. Vorrei parlarne con te.`);
+  document.getElementById('res').innerHTML=`
+    <span class="k">Il tuo risultato</span>
+    <h2>${nome}, ecco <em>cosa ti sta bloccando.</em></h2>
+    <div class="blk"><b>${a.blocco[0]}</b><p>${a.blocco[1]}</p></div>
+    <h2 style="font-size:26px;margin:26px 0 4px">I tuoi 3 consigli</h2>
+    ${a.consigli.map((c,i)=>`<div class="blk"><b>${i+1}. ${c[0]}</b><p>${c[1]}</p></div>`).join('')}
+    <div class="plan">
+      <span class="n">IL PIANO GIUSTO PER TE · ${P.n}</span>
+      <h3>${P.t}</h3>
+      <p>${P.d}</p>
+      <div class="pr"><s>${P.w}</s><strong>${P.p}</strong><span style="color:rgba(255,255,255,.6)">/mese</span></div>
+      <div class="scade">Prezzo Black Friday fino a domenica 29 novembre alle 23:59</div>
+      <a class="btn" href="index.html?piano=${p}" target="${DENTRO?'_top':'_self'}">Inizia con questo piano →</a>
+    </div>
+    <a class="wa" href="${wa}" target="_blank" rel="noopener">Hai dubbi? Scrivici su WhatsApp</a>
+    <a class="btn ghost" href="index.html#piani" target="${DENTRO?'_top':'_self'}" style="color:var(--navy);border-color:var(--line)">Vedi tutti i piani</a>
+    <p class="small">Ti abbiamo registrato: Alessandro o il team potrebbero scriverti per aiutarti a partire.</p>`;
+  vai(schermi.length-1);
+}
+</script>
+</body>
+</html>
