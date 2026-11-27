@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>SUPER-ALE · Benvenuto · Prenota la call di partenza</title>
+<meta name="robots" content="noindex,nofollow">
+<script src="traccia.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
@@ -47,10 +49,12 @@ p.lead{font-size:19px;color:var(--ink-soft)}
   try{ c=JSON.parse(localStorage.getItem('superale_cliente')||'{}')||{}; }catch(_){}
   var f=document.getElementById('cal');
   if(c.email){ var u=new URL(f.src); u.searchParams.set('name',c.nome||''); u.searchParams.set('email',c.email); if(c.tel) u.searchParams.set('a1',c.tel); f.src=u.toString(); }
+  // acquisto: una volta sola per persona (se ricarica la pagina non si conta due volte)
+  try{ var k='superale_acquisto_'+(c.email||'x'); if(c.piano && !localStorage.getItem(k)){ localStorage.setItem(k,'1'); traccia('acquisto',{piano:c.piano,transaction_id:'web-'+Date.now()}); } }catch(_){}
   var mandato=false;
   window.addEventListener('message',function(e){
     if(e.origin!=='https://calendly.com'||!e.data||e.data.event!=='calendly.event_scheduled'||mandato) return;
-    mandato=true;
+    mandato=true; try{ traccia('call_prenotata',{piano:c.piano||''}); }catch(_){}
     fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},keepalive:true,body:JSON.stringify({evento:'call_prenotata',nome:c.nome||'',email:c.email||'',telefono:c.tel||'',piano:c.piano||'',calendly:(e.data.payload&&e.data.payload.event&&e.data.payload.event.uri)||''})}).catch(function(){});
   });
 })();

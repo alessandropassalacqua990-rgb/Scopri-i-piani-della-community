@@ -3,8 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SUPER-ALE · Black Friday fino a domenica 29 novembre · Torna a piacerti</title>
-<meta name="description" content="Scheda palestra, piano corsa e nutrizionista con il supporto di Alessandro. Prezzi Black Friday fino a domenica 29 novembre alle 23:59.">
+<title>Personal trainer online: scheda palestra e piano corsa su misura · SUPER-ALE</title>
+<meta name="description" content="Scheda palestra personalizzata, piano corsa su Garmin o Apple Watch, nutrizionista e il supporto di Alessandro Passalacqua e del team, tutto in un'unica app. Da 39 €/mese, Black Friday fino a domenica 29 novembre.">
+<link rel="canonical" href="https://piani.super-ale.com/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#00225a">
+<meta name="author" content="Alessandro Passalacqua">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="SUPER-ALE">
+<meta property="og:url" content="https://piani.super-ale.com/">
+<meta property="og:title" content="Personal trainer online: scheda palestra e piano corsa su misura · SUPER-ALE">
+<meta property="og:description" content="Un piano palestra o corsa cucito su di te, seguito da Alessandro e dal team, tutto in un'unica app. Da 39 €/mese.">
+<meta property="og:image" content="https://piani.super-ale.com/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://piani.super-ale.com/img/og.jpg">
+<link rel="icon" href="img/favicon.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Service", "name": "Coaching online SUPER-ALE: scheda palestra e piano corsa personalizzati", "serviceType": "Personal trainer online", "url": "https://piani.super-ale.com/", "description": "Scheda palestra su misura, piano corsa personalizzato su Garmin o Apple Watch, nutrizionista e supporto di Alessandro Passalacqua e del team SUPER-ALE, tutto in un'unica app.", "provider": {"@type": "Person", "name": "Alessandro Passalacqua", "jobTitle": "Personal trainer e running coach", "url": "https://super-ale.com", "sameAs": ["https://www.instagram.com/alessandro.passalacqua"]}, "areaServed": {"@type": "Country", "name": "Italia"}, "availableLanguage": "it", "offers": [{"@type": "Offer", "name": "Scheda palestra", "price": "39", "priceCurrency": "EUR", "url": "https://piani.super-ale.com/#piani", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "39", "priceCurrency": "EUR", "unitText": "mese"}}, {"@type": "Offer", "name": "Solo corsa", "price": "39", "priceCurrency": "EUR", "url": "https://piani.super-ale.com/#piani", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "39", "priceCurrency": "EUR", "unitText": "mese"}}, {"@type": "Offer", "name": "Palestra + Corsa", "price": "69", "priceCurrency": "EUR", "url": "https://piani.super-ale.com/#piani", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "69", "priceCurrency": "EUR", "unitText": "mese"}}, {"@type": "Offer", "name": "Percorso completo", "price": "119", "priceCurrency": "EUR", "url": "https://piani.super-ale.com/#piani", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "119", "priceCurrency": "EUR", "unitText": "mese"}}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Fino a quando vale lo sconto?", "acceptedAnswer": {"@type": "Answer", "text": "Fino a domenica 29 novembre alle 23:59. Se ti iscrivi entro quell'ora, il prezzo resta questo per tutto l'abbonamento."}}, {"@type": "Question", "name": "Non mi sono mai allenato. Fa per me?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Ogni piano parte dal tuo livello: non importa se non hai mai messo piede in palestra o se ci vai già da anni."}}, {"@type": "Question", "name": "Quanto tempo mi serve?", "acceptedAnswer": {"@type": "Answer", "text": "Il piano si costruisce sui giorni che hai davvero. Se puoi allenarti tre volte a settimana, il piano è fatto per tre giorni."}}, {"@type": "Question", "name": "Che orologio serve per la corsa?", "acceptedAnswer": {"@type": "Answer", "text": "Garmin o Apple Watch. Se ne hai un altro, scrivici e vediamo insieme."}}, {"@type": "Question", "name": "Come funziona il pagamento?", "acceptedAnswer": {"@type": "Answer", "text": "Abbonamento mensile con carta, gestito in modo sicuro da Stripe."}}]}]</script>
+<script src="traccia.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
 <style>
@@ -433,7 +450,7 @@ const PIANI = {
 };
 const mod=document.getElementById('mod'), f=document.getElementById('mod-f'), err=document.getElementById('f-err');
 let scelto=null;
-function apri(p){
+function apri(p){ try{ traccia('scelta_piano',{piano:PIANI[p][0]}); }catch(_){}
   scelto=p; document.getElementById('mod-t').textContent=PIANI[p][0];
   document.getElementById('mod-p').textContent=PIANI[p][1]; document.getElementById('mod-was').textContent=PIANI[p][2];
   err.textContent=''; mod.classList.add('on'); setTimeout(()=>document.getElementById('f-nome').focus(),50);
@@ -447,7 +464,7 @@ if(qp && PIANI[qp]) setTimeout(()=>{ apri(qp); try{ const d=JSON.parse(sessionSt
 
 // quiz: si apre solo se clicchi "Non sai quale scegliere?"
 const qz=document.getElementById('qz'), qf=qz.querySelector('iframe');
-document.querySelectorAll('[data-quiz]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); if(!qf.src) qf.src=qf.dataset.src; qz.classList.add('on'); }));
+document.querySelectorAll('[data-quiz]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); if(!qf.src) qf.src=qf.dataset.src; qz.classList.add('on'); try{ traccia('quiz_aperto'); }catch(_){} }));
 qz.addEventListener('click',e=>{ if(e.target===qz||e.target.hasAttribute('data-qzx')) qz.classList.remove('on'); });
 document.addEventListener('keydown',e=>{ if(e.key==='Escape') qz.classList.remove('on'); });
 const soloNumeri=s=>s.replace(/[^0-9+]/g,'');
@@ -461,7 +478,8 @@ f.addEventListener('submit',async e=>{
   if(tel!==tel2) return err.textContent='I due numeri di cellulare non sono uguali: ricontrollali.';
   if(!document.getElementById('f-ok').checked) return err.textContent='Per continuare serve la spunta su termini e privacy.';
   err.textContent=''; const go=document.getElementById('f-go'); go.disabled=true; go.textContent='Un attimo…';
-  try{ await fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome+' '+cognome,email,telefono:tel,consenso:true,fonte:'Landing Black Friday',risposte:[{d:'Piano scelto:',r:PIANI[scelto][0]+' · '+PIANI[scelto][1]+'/mese'},{d:'Stato:',r:'ha compilato il modulo e sta andando al pagamento Stripe'}]}),keepalive:true}); }catch(_){}
+  try{ await fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome+' '+cognome,email,telefono:tel,consenso:true,fonte:'Landing Black Friday',risposte:[{d:'Piano scelto:',r:PIANI[scelto][0]+' · '+PIANI[scelto][1]+'/mese'},{d:'Stato:',r:'ha compilato il modulo e sta andando al pagamento Stripe'},{d:'Arriva da (link):',r:(function(){var u=window.superaleUtm&&superaleUtm();return u?[u.utm_source,u.utm_medium,u.utm_campaign,u.utm_content].filter(Boolean).join(' / ')||'ads':'diretto o Instagram'})()}]}),keepalive:true}); }catch(_){}
+  try{ traccia('lead',{fonte:'landing',piano:PIANI[scelto][0]}); traccia('inizio_pagamento',{piano:PIANI[scelto][0]}); }catch(_){}
   try{ localStorage.setItem('superale_cliente',JSON.stringify({nome:nome+' '+cognome,email,tel,piano:PIANI[scelto][0]})); }catch(_){}
   const u=new URL(STRIPE[scelto]); u.searchParams.set('prefilled_email',email); u.searchParams.set('client_reference_id',scelto+'_'+tel.replace('+',''));
   location.href=u.toString();

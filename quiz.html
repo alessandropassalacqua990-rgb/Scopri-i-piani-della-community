@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Il test SUPER-ALE · Perché non vedi risultati? Scoprilo in 60 secondi</title>
+<link rel="canonical" href="https://piani.super-ale.com/quiz.html">
+<meta name="robots" content="index,follow">
+<meta property="og:image" content="https://piani.super-ale.com/img/og.jpg">
+<script src="traccia.js"></script>
 <meta name="description" content="7 domande veloci: scopri cosa ti sta bloccando, ricevi 3 consigli pensati per te e il piano giusto da cui partire.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
@@ -131,7 +135,7 @@ Q.forEach((q,i)=>{
 const schermi=['s-intro',...Q.map((_,i)=>'s-q'+i),'s-form','s-res'];
 let cur=0;
 function vai(n){
-  cur=n; schermi.forEach((id,i)=>document.getElementById(id).classList.toggle('on',i===n));
+  cur=n; try{ if(n>0) traccia('quiz_domanda',{passo:n}); }catch(_){} schermi.forEach((id,i)=>document.getElementById(id).classList.toggle('on',i===n));
   document.getElementById('bar').style.width=Math.min(100,Math.round(n/(schermi.length-1)*100))+'%';
   window.scrollTo({top:0,behavior:'smooth'});
 }
@@ -199,6 +203,7 @@ document.getElementById('lead').addEventListener('submit',async e=>{
   const risposte=Q.map(q=>({d:q.t,r:R[q.id+'_testo']||''})).concat([{d:'Piano consigliato:',r:PIANI[p].t},{d:'Cosa lo blocca:',r:a.blocco[0]}]);
   try{ await fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:nome+' '+cognome,email,telefono:tel,consenso:true,fonte:'Quiz piani',obiettivo:R.obiettivo_testo,livello:R.partenza_testo,giorni:+R.giorni||null,risposte,ml:{piano_consigliato:PIANI[p].t,blocco:a.blocco[0]+'. '+a.blocco[1],consiglio_1:a.consigli[0]?a.consigli[0].join(': '):'',consiglio_2:a.consigli[1]?a.consigli[1].join(': '):'',consiglio_3:a.consigli[2]?a.consigli[2].join(': '):''}}),keepalive:true}); }catch(_){}
   try{ sessionStorage.setItem('superale_quiz',JSON.stringify({nome,cognome,email,tel})); }catch(_){}
+  try{ traccia('lead',{fonte:'quiz',piano:PIANI[p].t}); traccia('quiz_risultato',{piano:PIANI[p].t}); }catch(_){}
   mostra(nome,p,a);
 });
 function mostra(nome,p,a){
