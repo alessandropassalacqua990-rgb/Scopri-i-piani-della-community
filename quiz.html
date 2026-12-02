@@ -151,10 +151,10 @@ function piano(){
   return 'palestra-corsa';
 }
 const PIANI = {
-  'scheda':{n:'Piano 01',t:'Scheda palestra',p:'39 €',w:'50 €',d:'Una scheda cucita su di te, con progressioni settimanali e mensili, e l\'app SUPER-ALE per sapere ogni giorno cosa fare.'},
-  'corsa':{n:'Piano 02',t:'Solo corsa',p:'39 €',w:'50 €',d:'Un piano corsa costruito sul tuo livello, caricato sul tuo Garmin o Apple Watch, con l\'analisi dei tuoi dati ogni domenica.'},
-  'palestra-corsa':{n:'Piano 03',t:'Palestra + Corsa',p:'69 €',w:'80 €',d:'Scheda palestra e piano corsa pensati insieme, nella stessa settimana, così una cosa non rovina l\'altra.'},
-  'completo':{n:'Piano 04',t:'Percorso completo',p:'119 €',w:'140 €',d:'Allenamento, nutrizionista del team, check mensili con Alessandro e assistenza ogni giorno: qualcuno che ti segue passo per passo.'},
+  'scheda':{n:'Piano 01',t:'Scheda palestra',p:'40 €',d:'Una scheda cucita su di te, con progressioni settimanali e mensili, e l\'app SUPER-ALE per sapere ogni giorno cosa fare.'},
+  'corsa':{n:'Piano 02',t:'Solo corsa',p:'40 €',d:'Un piano corsa costruito sul tuo livello, caricato sul tuo Garmin o Apple Watch, con l\'analisi dei tuoi dati ogni domenica.'},
+  'palestra-corsa':{n:'Piano 03',t:'Palestra + Corsa',p:'70 €',d:'Scheda palestra e piano corsa pensati insieme, nella stessa settimana, così una cosa non rovina l\'altra.'},
+  'completo':{n:'Piano 04',t:'Percorso completo',p:'120 €',d:'Allenamento, nutrizionista del team, check mensili con Alessandro e assistenza ogni giorno: qualcuno che ti segue passo per passo.'},
 };
 // ---------- cosa ti blocca + 3 consigli ----------
 function analisi(){
@@ -219,8 +219,7 @@ function mostra(nome,p,a){
       <span class="n">IL PIANO GIUSTO PER TE · ${P.n}</span>
       <h3>${P.t}</h3>
       <p>${P.d}</p>
-      <div class="pr"><s>${P.w}</s><strong>${P.p}</strong><span style="color:rgba(255,255,255,.6)">/mese</span></div>
-      <div class="scade">Prezzo Cyber Monday fino a lunedì 30 novembre alle 23:59</div>
+      <div class="pr"><strong>${P.p}</strong><span style="color:rgba(255,255,255,.6)">/mese</span></div>
       <a class="btn" href="index.html?piano=${p}" target="${DENTRO?'_top':'_self'}">Inizia con questo piano →</a>
     </div>
     <a class="wa" href="${wa}" target="_blank" rel="noopener">Hai dubbi? Scrivici su WhatsApp</a>
