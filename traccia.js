@@ -61,9 +61,9 @@
     var b = document.createElement('div');
     b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookie');
     b.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#1a1a2e;border:1px solid #e6e4dd;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.18);padding:16px 18px;font:14px/1.5 system-ui,-apple-system,sans-serif';
-    b.innerHTML = '<p style="margin:0 0 12px">Usiamo cookie tecnici e, solo se accetti, cookie di analisi e marketing (Google Analytics, Microsoft Clarity, Meta) per capire come migliorare la pagina e mostrarti contenuti utili. <a href="https://app.super-ale.com/#/termini" target="_blank" rel="noopener" style="color:#00225a">Privacy</a></p>'
-      + '<div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" data-c="no" style="font:inherit;padding:9px 16px;border-radius:999px;border:1px solid #d8d6cf;background:#fff;color:#1a1a2e;cursor:pointer">Rifiuta</button>'
-      + '<button type="button" data-c="si" style="font:inherit;font-weight:700;padding:9px 18px;border-radius:999px;border:0;background:#00225a;color:#fff;cursor:pointer">Accetta</button></div>';
+    b.innerHTML = '<p style="margin:0 0 12px;color:#1a1a2e;font:14px/1.5 system-ui,-apple-system,sans-serif;text-align:left">We use technical cookies and, only if you accept, analytics and marketing cookies (Google Analytics, Microsoft Clarity, Meta) to improve this page and show you useful content. <a href="https://app.super-ale.com/#/termini" target="_blank" rel="noopener" style="color:#00225a;text-decoration:underline">Privacy policy</a></p>'
+      + '<div style="display:flex;gap:8px;justify-content:flex-end"><button type="button" data-c="no" style="font:inherit;padding:9px 16px;border-radius:999px;border:1px solid #d8d6cf;background:#fff;color:#1a1a2e;cursor:pointer">Decline</button>'
+      + '<button type="button" data-c="si" style="font:inherit;font-weight:700;padding:9px 18px;border-radius:999px;border:0;background:#00225a;color:#fff;cursor:pointer">Accept</button></div>';
     b.addEventListener('click', function (e) {
       var v = e.target.getAttribute && e.target.getAttribute('data-c'); if (!v) return;
       try { localStorage.setItem(CHIAVE, v); } catch (_) {}
