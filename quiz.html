@@ -7,7 +7,7 @@
 <link rel="canonical" href="https://piani.super-ale.com/quiz.html">
 <meta name="robots" content="index,follow">
 <meta property="og:image" content="https://piani.super-ale.com/img/og.jpg">
-<script src="traccia.js?v=3"></script>
+<script src="traccia.js?v=4"></script>
 <meta name="description" content="7 domande veloci: scopri cosa ti sta bloccando, ricevi 3 consigli pensati per te e il piano giusto da cui partire.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
@@ -151,10 +151,10 @@ function piano(){
   return 'palestra-corsa';
 }
 const PIANI = {
-  'scheda':{n:'Piano 01',t:'Scheda palestra',p:'40 €',d:'Una scheda cucita su di te, con progressioni settimanali e mensili, e l\'app SUPER-ALE per sapere ogni giorno cosa fare.'},
-  'corsa':{n:'Piano 02',t:'Solo corsa',p:'40 €',d:'Un piano corsa costruito sul tuo livello, caricato sul tuo Garmin o Apple Watch, con l\'analisi dei tuoi dati ogni domenica.'},
-  'palestra-corsa':{n:'Piano 03',t:'Palestra + Corsa',p:'70 €',d:'Scheda palestra e piano corsa pensati insieme, nella stessa settimana, così una cosa non rovina l\'altra.'},
-  'completo':{n:'Piano 04',t:'Percorso completo',p:'120 €',d:'Allenamento, nutrizionista del team, check mensili con Alessandro e assistenza ogni giorno: qualcuno che ti segue passo per passo.'},
+  'scheda':{n:'Piano 01',t:'Scheda palestra',d:'Una scheda cucita su di te, con progressioni settimanali e mensili, e l\'app SUPER-ALE per sapere ogni giorno cosa fare.'},
+  'corsa':{n:'Piano 02',t:'Solo corsa',d:'Un piano corsa costruito sul tuo livello, caricato sul tuo Garmin o Apple Watch, con l\'analisi dei tuoi dati ogni domenica.'},
+  'palestra-corsa':{n:'Piano 03',t:'Palestra + Corsa',d:'Scheda palestra e piano corsa pensati insieme, nella stessa settimana, così una cosa non rovina l\'altra.'},
+  'completo':{n:'Piano 04',t:'Percorso completo',d:'Allenamento, nutrizionista del team, check mensili con Alessandro e assistenza ogni giorno: qualcuno che ti segue passo per passo.'},
 };
 // ---------- cosa ti blocca + 3 consigli ----------
 function analisi(){
@@ -219,8 +219,7 @@ function mostra(nome,p,a){
       <span class="n">IL PIANO GIUSTO PER TE · ${P.n}</span>
       <h3>${P.t}</h3>
       <p>${P.d}</p>
-      <div class="pr"><strong>${P.p}</strong><span style="color:rgba(255,255,255,.6)">/mese</span></div>
-      <a class="btn" href="index.html?piano=${p}" target="${DENTRO?'_top':'_self'}">Inizia con questo piano →</a>
+      <a class="btn" href="index.html?piano=${p}" target="${DENTRO?'_top':'_self'}">Prenota la call →</a>
     </div>
     <a class="wa" href="${wa}" target="_blank" rel="noopener">Hai dubbi? Scrivici su WhatsApp</a>
     <a class="btn ghost" href="index.html#piani" target="${DENTRO?'_top':'_self'}" style="color:var(--navy);border-color:var(--line)">Vedi tutti i piani</a>
