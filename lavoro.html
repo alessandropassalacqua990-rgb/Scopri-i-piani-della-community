@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palestra e corsa per chi lavora: il metodo SUPER-ALE</title>
+<meta name="description" content="Ti costruiamo le sedute di palestra e corsa sulla base della tua agenda, anche se lavori 10 ore al giorno. Tutto nell'app SUPER-ALE, con Alessandro e il team. Prenota la call.">
+<link rel="canonical" href="https://piani.super-ale.com/lavoro.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#00225a">
+<meta name="author" content="Alessandro Passalacqua">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="SUPER-ALE">
+<meta property="og:url" content="https://piani.super-ale.com/lavoro.html">
+<meta property="og:title" content="Palestra e corsa per chi lavora: il metodo SUPER-ALE">
+<meta property="og:description" content="Palestra e corsa con un metodo, costruiti sulla base della tua agenda. Prenota la call.">
+<meta property="og:image" content="https://piani.super-ale.com/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://piani.super-ale.com/img/og.jpg">
+<link rel="icon" href="img/favicon.png">
+<script src="traccia.js?v=5"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yellow:#f9c108;--navy:#00225a;--navy-deep:#001640;--red:#9e1b2b;--green:#1f8a4c;
+  --paper:#fafaf7;--warm:#f4f2ec;--ink:#1a1a2e;--soft:#55556a;--muted:#8a8a96;--line:#e6e4dd;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;background:#cfc6b6}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:500;letter-spacing:-.025em;line-height:1.05;color:var(--navy)}
+em{font-style:italic}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h2 em{color:var(--red)}
+section{padding:84px 0}
+.k{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--red);margin-bottom:14px}
+.lead{font-size:19px;color:var(--soft);max-width:620px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--yellow);color:var(--navy);font-weight:800;font-size:16px;padding:17px 28px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;box-shadow:0 10px 24px rgba(249,193,8,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.dark{background:var(--navy);color:#fff;box-shadow:0 10px 24px rgba(0,34,90,.2)}
+.btn.line{background:transparent;color:var(--navy);border:1.5px solid var(--navy);box-shadow:none}
+.btn small{font-weight:600;opacity:.75}
+
+.bar{position:sticky;top:0;z-index:60;background:var(--red);color:#fff}
+.bar .wrap{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px;font-size:14px;font-weight:600;text-align:center}
+.bar b{background:#fff;color:var(--red);padding:2px 9px;border-radius:5px;font-size:12px;letter-spacing:.1em}
+.cd{display:inline-flex;gap:6px;align-items:center;font-variant-numeric:tabular-nums}
+.cd > span{display:inline-flex;align-items:baseline;gap:2px}
+.bar .cd span span{background:rgba(255,255,255,.18);padding:1px 7px;border-radius:5px;font-weight:800}
+.bar .cd i{font-style:normal;font-size:11px;opacity:.8}
+.big-cd{display:flex;gap:10px}
+.big-cd > div{background:var(--navy);color:#fff;border-radius:14px;padding:10px 0;width:74px;text-align:center}
+.big-cd b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:32px;line-height:1}
+.big-cd small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.scade{font-weight:700;color:var(--red);font-size:15px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.scade::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(158,27,43,.15);animation:pulse 1.6s infinite;flex:none}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(158,27,43,0)}}
+
+.hero{padding:44px 0 70px;background:linear-gradient(180deg,#fff, var(--paper))}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,70px)}
+.hero h1 em{color:var(--red)}
+.hero .lead{margin:20px 0 26px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-img{position:relative}
+.hero-img img{width:100%;aspect-ratio:4/5;max-height:600px;object-fit:cover;object-position:50% 25%;border-radius:26px}
+.hero-img .tag{position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:16px;padding:14px 18px;box-shadow:0 16px 36px rgba(0,22,64,.18);font-size:14px;max-width:250px}
+.hero-img .tag b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:24px;color:var(--navy);line-height:1.1}
+.hero-img .off{position:absolute;top:18px;right:18px;background:var(--yellow);color:var(--navy);border-radius:50%;width:110px;height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;transform:rotate(8deg);box-shadow:0 12px 28px rgba(0,0,0,.25);text-align:center;line-height:1.05}
+.hero-img .off small{font-size:10px;letter-spacing:.14em}
+.hero-img .off strong{font-family:'Fraunces',serif;font-size:34px;font-weight:500}
+
+.pain{background:var(--navy);color:#fff}
+.pain h2{color:#fff}.pain h2 em{color:var(--yellow)}
+.pain .k{color:var(--yellow)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.pc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:26px}
+.pc .e{font-size:26px}
+.pc h3{color:#fff;font-size:23px;margin:0 0 8px}
+.pc p{color:rgba(255,255,255,.72);font-size:15.5px}
+.pc.fin{background:var(--yellow);border:none}
+.pc.fin h3{color:var(--navy);font-size:30px}
+.pc.fin p{color:var(--navy)}
+
+.pd{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.pd figure{flex:var(--r) var(--r) calc(var(--r) * 200px);position:relative;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 24px rgba(0,22,64,.07);display:flex;flex-direction:column}
+.pd img{width:100%;height:auto;flex:none}
+.pd figcaption{margin-top:auto}
+.pd .t{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-weight:800;font-size:15px;letter-spacing:.04em;padding:6px 12px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.pd figcaption{padding:12px 14px;font-size:14px;color:var(--soft)}
+.pd figcaption b{font-family:'Fraunces',serif;font-weight:500;font-size:19px;color:var(--navy);display:block}
+
+
+.ora{background:var(--warm)}
+.ora .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.ora ol{list-style:none;counter-reset:n;display:grid;gap:18px;margin-top:26px}
+.ora li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;gap:14px}
+.ora li::before{content:counter(n);width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--yellow);font-family:'Fraunces',serif;font-size:20px;display:flex;align-items:center;justify-content:center}
+.ora li b{display:block;font-family:'Fraunces',serif;font-weight:500;font-size:21px;color:var(--navy)}
+.ora li span{color:var(--soft);font-size:15.5px}
+.ora .box{background:#fff;border-radius:24px;padding:34px;box-shadow:0 20px 50px rgba(0,22,64,.1)}
+.ora .box h3{font-size:28px;margin-bottom:8px}
+.ora .box p{color:var(--soft);margin-bottom:18px}
+
+.piani-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px 20px;position:relative;display:flex;flex-direction:column}
+.card.top{background:var(--navy);color:#fff;border:none;box-shadow:0 24px 50px rgba(0,22,64,.3)}
+.card .ribbon{position:absolute;top:-12px;left:20px;background:var(--yellow);color:var(--navy);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.card .n{font-size:12px;letter-spacing:.16em;font-weight:800;color:var(--muted)}
+.card.top .n{color:var(--yellow)}
+.card h3{font-size:25px;margin:6px 0 6px}
+.card.top h3{color:#fff}
+.card .for{font-size:14.5px;color:var(--soft);min-height:66px}
+.card.top .for{color:rgba(255,255,255,.75)}
+.price{margin:16px 0 4px}
+.price .was{display:flex;align-items:center;gap:8px}
+.price .was s{font-size:24px;font-weight:700;color:var(--muted);text-decoration-thickness:3px;text-decoration-color:var(--red)}
+.price .was em{font-style:normal;background:var(--red);color:#fff;font-weight:800;font-size:14px;padding:3px 9px;border-radius:6px}
+.price .now{font-family:'Fraunces',serif;font-weight:500;font-size:54px;line-height:1;color:var(--navy);margin-top:4px}
+.price .now small{font-family:'DM Sans';font-size:15px;color:var(--muted);font-weight:600}
+.card.top .price .now{color:var(--yellow)}
+.card.top .price .was s{color:rgba(255,255,255,.55)}
+.save{font-size:13.5px;font-weight:700;color:var(--green);margin-top:6px}
+.card.top .save{color:#8be0ad}
+.lock{font-size:12.5px;color:var(--muted);margin-top:2px}
+.card.top .lock{color:rgba(255,255,255,.6)}
+.card ul{list-style:none;margin:16px 0;display:grid;gap:7px;font-size:14.5px}
+.card li{display:grid;grid-template-columns:18px 1fr;gap:8px}
+.card li::before{content:"✓";color:var(--green);font-weight:800}
+.card.top li::before{color:var(--yellow)}
+.card .btn{width:100%;margin-top:auto}
+.card details{margin-top:12px;font-size:14px}
+.card summary{cursor:pointer;color:var(--navy);font-weight:700;list-style:none}
+.card.top summary{color:#fff}
+.card summary::-webkit-details-marker{display:none}
+.card summary::after{content:" +"}
+.card details[open] summary::after{content:" –"}
+.card details p{margin-top:8px;color:var(--soft);line-height:1.55}
+.card.top details p{color:rgba(255,255,255,.75)}
+.piani-note{margin-top:22px;text-align:center;font-size:14.5px;color:var(--soft)}
+.piani-note a{color:var(--navy);font-weight:700}
+
+.come{background:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.step{border-top:2px solid var(--navy);padding-top:16px}
+.step b{font-family:'Fraunces',serif;font-weight:500;font-size:15px;color:var(--muted)}
+.step h3{font-size:22px;margin:6px 0}
+.step p{font-size:15px;color:var(--soft)}
+.tools{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;margin-top:60px;background:var(--warm);border-radius:26px;padding:34px}
+.mini-phones{display:flex;gap:10px}
+.mini-phones img{width:120px;border-radius:18px;border:5px solid #000;aspect-ratio:921/2000;object-fit:cover;object-position:top;background:#000}
+.tools ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 26px}
+.tools li b{display:block;color:var(--navy);font-size:16px}
+.tools li span{font-size:14.5px;color:var(--soft)}
+
+.quiz{background:var(--navy);color:#fff;border-radius:28px;padding:46px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+.quiz h2{color:#fff}.quiz h2 em{color:var(--yellow)}
+.quiz p{color:rgba(255,255,255,.8);margin-top:12px}
+.quiz .q{display:grid;gap:8px}
+.quiz .q span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:11px 14px;font-size:14.5px}
+
+.faq{max-width:820px;margin:0 auto}
+details.f{border-bottom:1px solid var(--line);padding:18px 0}
+details.f summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:'Fraunces',serif;font-size:20px;color:var(--navy)}
+details.f summary::-webkit-details-marker{display:none}
+details.f summary::after{content:"+";font-family:'DM Sans';color:var(--muted)}
+details.f[open] summary::after{content:"–"}
+details.f p{margin-top:10px;color:var(--soft)}
+
+.fin-sec{background:var(--navy-deep);color:#fff;text-align:center}
+.fin-sec h2{color:#fff;font-size:clamp(36px,5vw,62px);max-width:800px;margin:0 auto}
+.fin-sec h2 em{color:var(--yellow)}
+.fin-sec .lead{color:rgba(255,255,255,.8);margin:16px auto 26px}
+.fin-sec .big-cd{justify-content:center;margin-bottom:28px}
+.fin-sec .big-cd > div{background:rgba(255,255,255,.1)}
+footer{background:var(--navy-deep);color:rgba(255,255,255,.4);font-size:13px;text-align:center;padding:24px 0 90px;border-top:1px solid rgba(255,255,255,.08)}
+
+.wa{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:800;font-size:15px;padding:13px 18px 13px 14px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.25)}
+.wa svg{width:24px;height:24px;fill:#fff}
+
+.mod{position:fixed;inset:0;z-index:100;background:rgba(0,16,40,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:16px}
+.mod.on{display:flex}
+.mod .box{background:var(--paper);border-radius:24px;max-width:500px;width:100%;max-height:94vh;overflow:auto;padding:32px 28px 24px;position:relative}
+.mod .x{position:absolute;top:12px;right:16px;border:none;background:none;font-size:28px;color:var(--muted);cursor:pointer}
+.mod h3{font-size:30px;margin:4px 0}
+.mod .pp{display:flex;align-items:baseline;gap:10px;margin:6px 0 4px}
+.mod .pp s{color:var(--muted);font-weight:700}
+.mod .pp strong{font-family:'Fraunces',serif;font-weight:500;font-size:30px;color:var(--navy)}
+.mod .scade{margin:8px 0 14px}
+.mod .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mod label{display:block;font-size:12.5px;font-weight:700;color:var(--soft);margin:10px 0 5px}
+.mod input[type=text],.mod input[type=email],.mod input[type=tel]{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.mod .err{color:var(--red);font-size:13.5px;margin-top:8px;font-weight:600}
+.mod .ck{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--soft);margin-top:14px}
+.mod .ck input{margin-top:3px;width:18px;height:18px;flex:none}
+.mod .btn{width:100%;margin-top:18px}
+.mod .cal{margin-top:10px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.mod .cal iframe{width:100%;height:680px;border:0;display:block}
+.mod.largo .box{max-width:720px}
+.mod .small{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+
+
+.qz{position:fixed;inset:0;z-index:110;background:rgba(0,16,40,.6);display:none;align-items:center;justify-content:center;padding:14px}
+.qz.on{display:flex}
+.qz .in{position:relative;width:100%;max-width:680px;height:min(860px,94vh);border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4);background:var(--navy)}
+.qz iframe{width:100%;height:100%;border:0;display:block}
+.qz .x{position:absolute;top:10px;right:12px;z-index:2;width:38px;height:38px;border-radius:50%;border:none;background:rgba(255,255,255,.15);color:#fff;font-size:24px;cursor:pointer}
+
+@media (max-width:980px){
+  section{padding:64px 0}
+  .hero .wrap,.ora .wrap,.quiz{grid-template-columns:1fr;gap:30px}
+  .hero-img{order:-1}.hero-img img{max-height:420px;aspect-ratio:1/1}
+  .grid3{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .tools{grid-template-columns:1fr}.tools ul{grid-template-columns:1fr}
+  .quiz{padding:30px 24px}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .bar .wrap{font-size:12.5px;gap:8px}.bar .t{display:none}
+  .cards,.steps{grid-template-columns:1fr}
+  .pd{gap:8px}.pd figure{flex:0 0 calc(var(--w) * (100% - var(--g)));order:var(--o)}.pd .t{font-size:11px;padding:4px 8px;top:6px;left:6px}.pd figcaption{padding:8px 10px;font-size:12px}.pd figcaption b{font-size:15px}
+  .grid3{grid-template-columns:1fr 1fr;gap:10px}.pc{padding:16px}.pc .e{font-size:20px}.pc h3{font-size:18px;margin:0 0 6px}.pc p{font-size:13.5px}.pc.fin{grid-column:span 2}.pc.fin h3{font-size:24px}
+  .hero-img img{max-height:320px}.hero{padding-top:24px}
+  .big-cd > div{width:64px}.big-cd b{font-size:26px}
+  .hero-img .off{width:86px;height:86px}.hero-img .off strong{font-size:26px}
+  .hero-img .tag{left:10px;bottom:10px}
+  .mini-phones img{width:96px}
+  .mod .g2{grid-template-columns:1fr}
+  .wa span{display:none}.wa{padding:14px}
+}
+
+/* lavoro.html */
+.hero .wrap{grid-template-columns:1fr 1fr}
+.hero-img img{max-height:720px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+.metodo .box .wk{display:grid;gap:8px;margin:6px 0 20px}
+.metodo .box .wk div{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:12px;background:var(--warm);font-size:15px}
+.metodo .box .wk b{color:var(--navy)}
+.metodo .box .wk .r{background:#fff;border:1px dashed var(--line);color:var(--muted)}
+.fb{columns:3 280px;column-gap:16px;margin-top:36px}
+.fb img{width:100%;display:block;border-radius:18px;margin:0 0 16px;box-shadow:0 8px 24px rgba(0,22,64,.08);break-inside:avoid}
+
+.appsec{background:#fff}
+.appsec .phones{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:40px}
+.appsec .ph{text-align:center}
+.appsec .ph .fr{border-radius:34px;border:8px solid #0d0f14;background:#0d0f14;overflow:hidden;aspect-ratio:9/19;box-shadow:0 24px 50px rgba(0,22,64,.18)}
+.appsec .ph img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.appsec .ph b{display:block;margin-top:16px;color:var(--navy);font-family:'Fraunces',serif;font-weight:500;font-size:20px}
+.appsec .ph span{display:block;color:var(--soft);font-size:14.5px;margin-top:4px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:50px}
+.vs > div{border-radius:22px;padding:28px 30px}
+.vs .no{background:var(--warm)}
+.vs .si{background:var(--navy);color:#fff}
+.vs h3{font-size:24px;margin-bottom:14px}
+.vs .si h3{color:#fff}
+.vs ul{list-style:none;display:grid;gap:10px}
+.vs li{padding-left:28px;position:relative;font-size:15.5px}
+.vs .no li{color:var(--soft)}
+.vs .no li::before{content:'×';position:absolute;left:0;top:-2px;color:var(--red);font-weight:800;font-size:19px}
+.vs .si li::before{content:'✓';position:absolute;left:0;top:-1px;color:var(--yellow);font-weight:800}
+.fb3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;align-items:start}
+.fb3 > div{display:grid;gap:16px}
+.fb3 img{width:100%;display:block;border-radius:18px;box-shadow:0 8px 24px rgba(0,22,64,.08)}
+@media (max-width:860px){
+  .appsec .phones{grid-template-columns:repeat(2,1fr);gap:16px}
+  .vs,.fb3{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Palestra e corsa con un metodo, <em>anche se lavori 10 ore al giorno.</em></h1>
+    <p class="lead">Non ti serve più tempo, ti serve una settimana costruita sulla tua agenda. Ti costruiamo noi le sedute di palestra e corsa intorno al tuo lavoro, e le segui tutte dall'app SUPER&#8209;ALE.</p>
+    <div class="ctas">
+      <a class="btn" href="#call" data-call>Costruiamo la tua settimana →</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="img/f_lavoro_hero.jpg" alt="Alessandro Passalacqua" style="object-position:50% 30%">
+    <div class="tag"><b>Pensato per chi lavora</b></div>
+  </div>
+</div></header>
+
+<section class="pain"><div class="wrap">
+  <span class="k">Ti riconosci?</span>
+  <h2>Se lavori tanto, <em>almeno una di queste</em> la conosci.</h2>
+  <div class="grid3">
+    <div class="pc"><h3>Le schede da sei giorni</h3><p>Ne fai due, salti le altre quattro, e a fine settimana ti senti in colpa.</p></div>
+    <div class="pc"><h3>Una riunione e salta tutto</h3><p>Basta un imprevisto al lavoro e la settimana di allenamento è persa.</p></div>
+    <div class="pc"><h3>Entri in palestra e improvvisi</h3><p>Hai un'ora, non sai cosa fare e alla fine ripeti sempre gli stessi esercizi.</p></div>
+    <div class="pc"><h3>O corri o fai pesi</h3><p>Vorresti fare tutti e due, ma non sai come incastrarli senza che uno rovini l'altro.</p></div>
+    <div class="pc"><h3>La sera sei senza energie</h3><p>Arrivi a fine giornata scarico e l'allenamento è la prima cosa che salta.</p></div>
+    <div class="pc fin"><h3>Ti serve una settimana fatta sulla tua vita</h3><p>Sedute pensate per i giorni e le ore che hai davvero, e qualcuno che le adatta quando il lavoro cambia.</p></div>
+  </div>
+</div></section>
+
+<section class="ora metodo"><div class="wrap">
+  <div>
+    <span class="k">Il metodo SUPER-ALE</span>
+    <h2>Si parte dalla tua agenda, <em>poi arriva la scheda.</em></h2>
+    <ol>
+      <li><div><b>Il giorno più pieno diventa riposo</b><span>Guardiamo insieme la tua settimana e costruiamo gli allenamenti intorno al lavoro.</span></div></li>
+      <li><div><b>Palestra e corsa nella stessa settimana</b><span>Le sedute pesanti non cadono mai prima delle corse importanti, e la corsa non ti toglie forza in sala pesi.</span></div></li>
+      <li><div><b>Ogni settimana lo stimolo sale</b><span>Il piano va avanti in fasi da circa sei settimane, perché il corpo cresce solo se riceve stimoli sempre maggiori.</span></div></li>
+      <li><div><b>Se il lavoro cambia, il piano si adatta</b><span>Una trasferta, una settimana piena: si sposta la seduta e si va avanti.</span></div></li>
+    </ol>
+  </div>
+  <div class="box">
+    <h3>Un esempio di settimana</h3>
+    <p>Tre sedute di pesi e tre corse, con il giorno più pieno lasciato libero. La tua la costruiamo sulla tua agenda.</p>
+    <div class="wk">
+      <div><span>Lunedì</span><b>Pesi, total body</b></div>
+      <div><span>Martedì</span><b>Corsa facile</b></div>
+      <div><span>Mercoledì</span><b>Pesi, total body</b></div>
+      <div><span>Giovedì</span><b>Corsa di qualità</b></div>
+      <div class="r"><span>Venerdì</span><span>riposo, il giorno più pieno</span></div>
+      <div><span>Sabato</span><b>Pesi, total body</b></div>
+      <div><span>Domenica</span><b>Corsa lunga facile</b></div>
+    </div>
+    <a class="btn" href="#call" data-call style="width:100%">Costruiamo la tua →</a>
+  </div>
+</div></section>
+
+<section class="appsec"><div class="wrap">
+  <div class="center"><span class="k">Tutto in un'app</span>
+  <h2>Sei già incasinato col lavoro: <em>almeno l'allenamento deve essere semplice.</em></h2>
+  <p class="lead" style="margin-top:12px;max-width:760px;margin-left:auto;margin-right:auto">Niente PDF da cercare, chat da scorrere o fogli da stampare. Apri l'app SUPER-ALE e trovi tutto quello che ti serve, ogni giorno, in un posto solo.</p></div>
+  <div class="phones">
+    <div class="ph"><div class="fr"><img src="img/app_oggi.jpg" alt="La seduta di oggi nell'app" loading="lazy"></div><b>La seduta di oggi</b><span>La apri e sai già cosa fare.</span></div>
+    <div class="ph"><div class="fr"><img src="img/app_seduta.jpg" alt="Esercizi, carichi e timer nell'app" loading="lazy"></div><b>Video, carichi e timer</b><span>Segni serie e chili, il recupero lo conta l'app.</span></div>
+    <div class="ph"><div class="fr"><img src="img/app_settimana_corsa.jpg" alt="La corsa della settimana nell'app" loading="lazy"></div><b>La corsa della settimana</b><span>E sul tuo orologio ti guida passo passo.</span></div>
+    <div class="ph"><div class="fr"><img src="img/app_cibo.jpg" alt="Cosa mangiare nell'app" loading="lazy"></div><b>Cosa mangiare</b><span>Ricette per chi si allena e, se ti serve, il nutrizionista.</span></div>
+  </div>
+  <div class="vs">
+    <div class="no"><h3>Come ti alleni adesso</h3><ul>
+      <li>La scheda in un PDF che non trovi mai</li>
+      <li>I carichi segnati sulle note del telefono</li>
+      <li>Il piano corsa in uno screenshot</li>
+      <li>I consigli sparsi tra chat e messaggi vocali</li>
+    </ul></div>
+    <div class="si"><h3>Con l'app SUPER-ALE</h3><ul>
+      <li>Ogni giorno la seduta pronta, con i video</li>
+      <li>Carichi e progressi salvati da soli</li>
+      <li>La corsa già caricata sul tuo orologio</li>
+      <li>Palestra, corsa e cibo nello stesso posto</li>
+    </ul></div>
+  </div>
+  <div class="center" style="margin-top:34px"><a class="btn" href="#call" data-call>Voglio la mia settimana nell'app →</a></div>
+</div></section>
+
+<section id="risultati"><div class="wrap">
+  <div class="center"><span class="k">Risultati veri</span>
+  <h2>Persone con una vita piena, <em>che hanno smesso di improvvisare.</em></h2>
+  <p class="lead" style="margin-top:12px">Lavoro, famiglia, turni. Nessuno aveva ore da regalare alla palestra: avevano un piano costruito sulla loro settimana.</p></div>
+  <div class="pd">
+    <figure style="--r:0.798;--w:0.5882;--o:1;--g:8px"><img src="img/pd_lucrezia.jpg" alt="Lucrezia prima e dopo" loading="lazy"><span class="t">1 MESE</span><figcaption><b>Lucrezia</b></figcaption></figure>
+    <figure style="--r:1.498;--w:0.4934;--o:3;--g:8px"><img src="img/pd_federica.jpg" alt="Federica prima e dopo" loading="lazy"><span class="t">1 MESE</span><figcaption><b>Federica</b></figcaption></figure>
+    <figure style="--r:0.562;--w:0.4118;--o:2;--g:8px"><img src="img/pd_elisa.jpg" alt="Elisa prima e dopo" loading="lazy"><span class="t">1 MESE</span><figcaption><b>Elisa</b></figcaption></figure>
+    <figure style="--r:1.538;--w:0.5066;--o:4;--g:8px"><img src="img/pd_marco.jpg" alt="Marco prima e dopo" loading="lazy"><span class="t">1 MESE</span><figcaption><b>Marco</b></figcaption></figure>
+    <figure style="--r:2.007;--w:1.0000;--o:5;--g:0px"><img src="img/pd_simone.jpg" alt="Simone prima e dopo" loading="lazy"><span class="t">4 MESI</span><figcaption><b>Simone</b>da 90 a 83 kg e la prima mezza maratona in 2:17</figcaption></figure>
+    <figure style="--r:1.298;--w:0.4180;--o:6;--g:8px"><img src="img/pd_davide.jpg" alt="Davide prima e dopo" loading="lazy"><span class="t">2 MESI</span><figcaption><b>Davide</b></figcaption></figure>
+    <figure style="--r:1.806;--w:0.5820;--o:7;--g:8px"><img src="img/pd_sebastiano.jpg" alt="Sebastiano prima e dopo" loading="lazy"><span class="t">2 MESI</span><figcaption><b>Sebastiano</b></figcaption></figure>
+  </div>
+</div></section>
+
+<section style="background:var(--warm)"><div class="wrap">
+  <div class="center"><span class="k">Cosa ci scrivono</span>
+  <h2>I messaggi di chi <em>si allena con noi.</em></h2></div>
+  <div class="fb3"><div><img src="img/fb_7.jpg" alt="Messaggio di un cliente" loading="lazy"><img src="img/fb_3.jpg" alt="Messaggio di un cliente" loading="lazy"></div><div><img src="img/fb_2.jpg" alt="Messaggio di un cliente" loading="lazy"><img src="img/fb_5.jpg" alt="Messaggio di un cliente" loading="lazy"><img src="img/fb_8.jpg" alt="Messaggio di un cliente" loading="lazy"></div><div><img src="img/fb_6.jpg" alt="Messaggio di un cliente" loading="lazy"><img src="img/fb_1.jpg" alt="Messaggio di un cliente" loading="lazy"><img src="img/fb_4.jpg" alt="Messaggio di un cliente" loading="lazy"></div></div>
+</div></section>
+
+<section class="come"><div class="wrap">
+  <span class="k">Come funziona</span>
+  <h2>Prima ci conosciamo, <em>poi hai una settimana tutta tua.</em></h2>
+  <div class="steps">
+    <div class="step"><b>01</b><h3>Prenoti la call</h3><p>Lasci nome, email e telefono e scegli giorno e ora che ti vanno bene.</p></div>
+    <div class="step"><b>02</b><h3>Guardiamo la tua agenda</h3><p>Lavoro, giorni liberi, livello, obiettivo, eventuali dolori: capiamo da dove parti e dove vuoi arrivare.</p></div>
+    <div class="step"><b>03</b><h3>Si parte</h3><p>Costruiamo le tue sedute di palestra e corsa e le trovi nell'app, pronte da seguire.</p></div>
+  </div>
+  
+</div></section>
+
+<section style="background:var(--warm)"><div class="wrap">
+  <div class="center"><span class="k">Domande</span><h2 style="margin-bottom:24px">Prima che tu me lo chieda.</h2></div>
+  <div class="faq">
+    <details class="f"><summary>Ho orari che cambiano ogni settimana. Funziona lo stesso?</summary><p>Sì. Il piano si costruisce sui giorni che hai davvero e, se la settimana cambia, si spostano le sedute e si va avanti.</p></details>
+    <details class="f"><summary>Quanti giorni mi servono?</summary><p>Si parte da quelli che hai. Tre sedute di pesi a settimana sono l'ideale, ma anche con due si ottengono risultati se le fai per mesi.</p></details>
+    <details class="f"><summary>Non ho mai corso. Fa per me?</summary><p>Sì. Ogni piano parte dal tuo livello: si comincia con corse facili e si costruisce piano piano.</p></details>
+    <details class="f"><summary>Che orologio serve per la corsa?</summary><p>Garmin o Apple Watch. Se ne hai un altro, scrivici e vediamo insieme.</p></details>
+    <details class="f"><summary>Quanto costa?</summary><p>Dipende da quello che ti serve. In call ti spieghiamo tutto e scegli tu, senza fretta.</p></details>
+    <details class="f"><summary>Ho ancora un dubbio.</summary><p><a href="https://wa.me/971552854690?text=Ciao%20Alessandro%2C%20lavoro%20tanto%20e%20vorrei%20capire%20come%20allenarmi" target="_blank" rel="noopener" style="color:var(--navy);font-weight:700">Scrivici su WhatsApp</a> e ti rispondiamo noi.</p></details>
+  </div>
+</div></section>
+
+<section class="fin-sec"><div class="wrap">
+  <span class="k" style="color:var(--yellow)">Il primo passo</span>
+  <h2>Il fisico che vuoi <em>ci sta anche nella tua agenda.</em></h2>
+  <p class="lead">Prenota la call: guardiamo insieme la tua settimana e costruiamo le tue sedute di palestra e corsa.</p>
+  <a class="btn" href="#call" data-call>Prenota la call →</a>
+</div></section>
+<footer>© SUPER-ALE · Alessandro Passalacqua</footer>
+
+<a class="wa" href="https://wa.me/971552854690?text=Ciao%20Alessandro%2C%20lavoro%20tanto%20e%20ho%20un%20dubbio" target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.8 11.9 11.9 0 004.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+  <span>Scrivici su WhatsApp</span>
+</a>
+
+
+<div class="qz" id="qz" role="dialog" aria-modal="true" aria-label="Quale piano fa per te"><div class="in"><button class="x" type="button" aria-label="Chiudi" data-qzx>×</button><iframe title="Quale piano fa per te" data-src="quiz.html?dentro=1"></iframe></div></div>
+<div class="mod" id="mod" role="dialog" aria-modal="true" aria-labelledby="mod-t">
+  <div class="box">
+    <button class="x" type="button" aria-label="Chiudi" data-chiudi>×</button>
+    <div id="passo1">
+    <span class="k" id="mod-k">Prenota la call</span>
+    <h3 id="mod-t">Parliamone in call</h3>
+    <p class="small" style="text-align:left;margin:6px 0 4px">Guardiamo insieme la tua agenda e capiamo come costruire le tue sedute. Lascia i tuoi dati e poi scegli giorno e ora.</p>
+    <form id="mod-f" novalidate>
+      <div class="g2">
+        <div><label for="f-nome">Nome</label><input type="text" id="f-nome" autocomplete="given-name" required></div>
+        <div><label for="f-cognome">Cognome</label><input type="text" id="f-cognome" autocomplete="family-name" required></div>
+      </div>
+      <label for="f-email">Email</label><input type="email" id="f-email" autocomplete="email" required>
+      <label for="f-tel">Cellulare</label><input type="tel" id="f-tel" autocomplete="tel" placeholder="+39 333 1234567" required>
+      <label for="f-tel2">Riscrivi il cellulare</label><input type="tel" id="f-tel2" autocomplete="off" placeholder="per sicurezza, una seconda volta" required>
+      <div class="err" id="f-err"></div>
+      <label class="ck"><input type="checkbox" id="f-ok" required><span>Ho letto i <a href="https://app.super-ale.com/#/termini" target="_blank" rel="noopener">termini</a> e la <a href="https://app.super-ale.com/#/informativa" target="_blank" rel="noopener">privacy</a> e accetto di essere ricontattato per il mio percorso.</span></label>
+      <button class="btn" type="submit" id="f-go">Scegli giorno e ora →</button>
+    </form>
+    </div>
+    <div id="passo2" style="display:none">
+      <span class="k">Ultimo passo</span>
+      <h3>Scegli giorno e ora</h3>
+      <div class="cal"><iframe id="cal" title="Prenota la call" data-src="https://calendly.com/super-ale-info/30min?hide_gdpr_banner=1&embed_domain=piani.super-ale.com&embed_type=Inline"></iframe></div>
+    </div>
+    <div id="passo3" style="display:none;text-align:center;padding:20px 0">
+      <span class="k">Fatto</span>
+      <h3>Call prenotata!</h3>
+      <p class="small" style="font-size:15px">Ti arriva una mail con giorno e ora. Ci sentiamo in call: intanto, se hai un dubbio, scrivici su WhatsApp.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+// ---------- PRENOTA LA CALL (29 nov 2026: niente prezzi, solo call) ----------
+const CRM = 'https://superale-crm.small-resonance-a93e.workers.dev';
+const PIANI = { 'scheda':'Scheda palestra', 'corsa':'Solo corsa', 'palestra-corsa':'Palestra + Corsa', 'completo':'Percorso completo' };
+const mod=document.getElementById('mod'), f=document.getElementById('mod-f'), err=document.getElementById('f-err');
+const p1=document.getElementById('passo1'), p2=document.getElementById('passo2'), p3=document.getElementById('passo3'), cal=document.getElementById('cal');
+let scelto=null, cliente={};
+function apri(p){
+  scelto=PIANI[p]?p:null;
+  try{ if(scelto) traccia('scelta_piano',{piano:PIANI[scelto]}); }catch(_){}
+  document.getElementById('mod-k').textContent = scelto ? 'Prenota la call · '+PIANI[scelto] : 'Prenota la call';
+  if(p2.style.display==='none' && p3.style.display==='none'){ err.textContent=''; setTimeout(()=>document.getElementById('f-nome').focus(),50); }
+  mod.classList.add('on');
+}
+document.querySelectorAll('[data-piano]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); apri(a.dataset.piano); }));
+document.querySelectorAll('[data-call]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); apri(null); }));
+mod.addEventListener('click',e=>{ if(e.target===mod||e.target.hasAttribute('data-chiudi')) mod.classList.remove('on'); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') mod.classList.remove('on'); });
+// dal quiz: index.html?piano=completo apre subito il modulo (con i dati già compilati)
+const qs=new URLSearchParams(location.search), qp=qs.get('piano');
+if(qp && PIANI[qp]) setTimeout(()=>{ apri(qp); try{ const d=JSON.parse(sessionStorage.getItem('superale_quiz')||'{}'); ['nome','cognome','email'].forEach(k=>{ if(d[k]) document.getElementById('f-'+k).value=d[k]; }); if(d.tel){ document.getElementById('f-tel').value=d.tel; document.getElementById('f-tel2').value=d.tel; } }catch(_){} },400);
+
+// quiz: si apre solo se clicchi "Non sai quale scegliere?"
+const qz=document.getElementById('qz'), qf=qz.querySelector('iframe');
+document.querySelectorAll('[data-quiz]').forEach(a=>a.addEventListener('click',e=>{ e.preventDefault(); if(!qf.src) qf.src=qf.dataset.src; qz.classList.add('on'); try{ traccia('quiz_aperto'); }catch(_){} }));
+qz.addEventListener('click',e=>{ if(e.target===qz||e.target.hasAttribute('data-qzx')) qz.classList.remove('on'); });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') qz.classList.remove('on'); });
+const soloNumeri=s=>s.replace(/[^0-9+]/g,'');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const nome=v('f-nome'), cognome=v('f-cognome'), email=v('f-email'), tel=soloNumeri(v('f-tel')), tel2=soloNumeri(v('f-tel2'));
+  if(!nome||!cognome) return err.textContent='Scrivi nome e cognome.';
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return err.textContent='Controlla l\'email: sembra scritta male.';
+  if(tel.replace('+','').length<8) return err.textContent='Controlla il numero di cellulare.';
+  if(tel!==tel2) return err.textContent='I due numeri di cellulare non sono uguali: ricontrollali.';
+  if(!document.getElementById('f-ok').checked) return err.textContent='Per continuare serve la spunta su termini e privacy.';
+  err.textContent=''; const go=document.getElementById('f-go'); go.disabled=true; go.textContent='Un attimo…';
+  const piano = scelto ? PIANI[scelto] : 'Da decidere in call';
+  cliente={nome:nome+' '+cognome,email,tel,piano};
+  try{ await fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:cliente.nome,email,telefono:tel,consenso:true,fonte:'Landing chi lavora (SETTIMANA)',risposte:[{d:'Piano che gli interessa:',r:piano},{d:'Stato:',r:'ha lasciato i dati e sta scegliendo giorno e ora della call'},{d:'Arriva da (link):',r:(function(){var u=window.superaleUtm&&superaleUtm();return u?[u.utm_source,u.utm_medium,u.utm_campaign,u.utm_content].filter(Boolean).join(' / ')||'ads':'diretto o Instagram'})()}]}),keepalive:true}); }catch(_){}
+  try{ traccia('lead',{fonte:'landing_lavoro',piano}); }catch(_){}
+  try{ localStorage.setItem('superale_cliente',JSON.stringify(cliente)); }catch(_){}
+  const u=new URL(cal.dataset.src); u.searchParams.set('name',cliente.nome); u.searchParams.set('email',email); u.searchParams.set('a1',tel);
+  cal.src=u.toString(); p1.style.display='none'; p2.style.display='block'; mod.classList.add('largo');
+  go.disabled=false; go.textContent='Scegli giorno e ora →';
+});
+// Calendly: quando la call è prenotata → avviso al CRM (Notion + Telegram) e evento Schedule
+let mandato=false;
+window.addEventListener('message',e=>{
+  if(e.origin!=='https://calendly.com'||!e.data||e.data.event!=='calendly.event_scheduled'||mandato) return;
+  mandato=true; try{ traccia('call_prenotata',{piano:cliente.piano||''}); }catch(_){}
+  fetch(CRM,{method:'POST',headers:{'Content-Type':'application/json'},keepalive:true,body:JSON.stringify({evento:'call_prenotata',nome:cliente.nome||'',email:cliente.email||'',telefono:cliente.tel||'',piano:cliente.piano||'',calendly:(e.data.payload&&e.data.payload.event&&e.data.payload.event.uri)||''})}).catch(()=>{});
+  setTimeout(()=>{ p2.style.display='none'; p3.style.display='block'; mod.classList.remove('largo'); },2500);
+});
+</script>
+</body>
+</html>
